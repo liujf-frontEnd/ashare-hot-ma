@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+*.log
+.git/COMMIT_MSG.txt
+_replay_*.py
+.DS_Store
+Thumbs.db
